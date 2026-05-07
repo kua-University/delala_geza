@@ -33,15 +33,7 @@ This prototype applies your ASR-driven redesign to a working HTML, CSS, JavaScri
 
 ## Run locally
 
-1. Import `database/schema.sql` into a MySQL or MariaDB database named `delala_geza`.
+1. Import `database/schema.sql` into a MySQL or MariaDB database named `delala_geza1`.
 2. Update `php/db.php` if your credentials differ.
 3. Serve the project through PHP/Apache or run `docker compose up --build`.
 4. Open `http://localhost:8080` if using Docker.
-
-## Important note
-
-The upgraded working copy is in:
-
-`C:\Users\Nebiyu yonas\Desktop\1\delala_geza`
-
-The original project path was read-only in this session, so changes were applied to this writable clone.
