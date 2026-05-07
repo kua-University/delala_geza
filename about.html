@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Architecture | Delala Geza</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="site-shell">
+    <header class="site-header">
+      <a class="brand" href="index.html">
+        <div class="brand-mark">DG</div>
+        <div class="brand-copy">
+          <strong>Delala Geza</strong>
+          <small>ASR-driven architecture</small>
+        </div>
+      </a>
+      <nav class="site-nav">
+        <a href="index.html">Home</a>
+        <a href="browse.html">Browse</a>
+        <a href="list-property.html">Seller Hub</a>
+        <a class="active" href="about.html">Architecture</a>
+      </nav>
+      <div id="user-profile-container" class="user-slot"></div>
+    </header>
+
+    <main>
+      <section class="page-section">
+        <p class="eyebrow">Hybrid microservices and event-driven design</p>
+        <h1>How this prototype maps your ASRs into code modules.</h1>
+        <p class="lead">The live site is still a PHP prototype, but its internal organization mirrors the architecture you described: an edge-aware frontend, modular backend services, read/write separation, rate limiting, idempotent booking, repository abstraction, and strategy-based payment integration.</p>
+      </section>
+
+      <section class="feature-grid" style="margin-top:1rem;">
+        <article class="panel">
+          <h3>API Gateway and edge layer</h3>
+          <p class="support-text">Simulated in the prototype with role-aware entry, rate limiting, and centralized API boundaries. In deployment this would sit behind Cloudflare or CloudFront.</p>
+        </article>
+        <article class="panel">
+          <h3>Asynchronous core</h3>
+          <p class="support-text">Reservation events are logged through an event bus abstraction and turned into seller notifications, modeling a message-broker flow.</p>
+        </article>
+        <article class="panel">
+          <h3>Polyglot persistence path</h3>
+          <p class="support-text">The current prototype uses MySQL and event files, while the structure leaves room for PostgreSQL, Redis, and Elasticsearch later.</p>
+        </article>
+        <article class="panel">
+          <h3>Applied patterns</h3>
+          <p class="support-text">Repository, Strategy, CQRS-like reads, idempotency, throttling, and service orchestration are all visible in the PHP modules.</p>
+        </article>
+      </section>
+
+      <section class="page-section" style="margin-top:1rem;">
+        <div class="section-head">
+          <div>
+            <p class="eyebrow">Runtime evidence</p>
+            <h2>Prototype service health</h2>
+          </div>
+        </div>
+        <div id="service-grid" class="metrics-grid"></div>
+      </section>
+    </main>
+
+    <footer></footer>
+  </div>
+
+  <script type="module" src="js/about.js"></script>
+</body>
+</html>

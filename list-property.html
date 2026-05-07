@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Seller Hub | Delala Geza</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="site-shell">
+    <header class="site-header">
+      <a class="brand" href="index.html">
+        <div class="brand-mark">DG</div>
+        <div class="brand-copy">
+          <strong>Delala Geza</strong>
+          <small>Seller command area</small>
+        </div>
+      </a>
+      <nav class="site-nav">
+        <a href="index.html">Home</a>
+        <a href="browse.html">Browse</a>
+        <a class="active" href="list-property.html">Seller Hub</a>
+        <a href="about.html">Architecture</a>
+      </nav>
+      <div id="user-profile-container" class="user-slot"></div>
+    </header>
+
+    <main>
+      <section class="dashboard-hero">
+        <p class="eyebrow">Seller flow</p>
+        <h1>Welcome back, <span id="seller-name">Seller</span>.</h1>
+        <p class="lead">This page is the write side of the prototype. Sellers can create and manage listings, while reservation interest appears through the notification module.</p>
+      </section>
+
+      <section class="two-col" style="margin-top:1rem;">
+        <div class="form-shell">
+          <p class="eyebrow">Create listing</p>
+          <h2>Post a new property</h2>
+          <form id="propertyForm" class="form-grid two" enctype="multipart/form-data">
+            <label class="field">
+              <span>Property type</span>
+              <select name="property_type">
+                <option>Apartment</option>
+                <option>Villa</option>
+                <option>Studio</option>
+                <option>Penthouse</option>
+                <option>Single-family home</option>
+              </select>
+            </label>
+            <label class="field">
+              <span>Transaction type</span>
+              <select name="transaction_type">
+                <option>Rent</option>
+                <option>Sale</option>
+              </select>
+            </label>
+            <label class="field">
+              <span>Price</span>
+              <input type="number" name="price" required>
+            </label>
+            <label class="field">
+              <span>Location</span>
+              <input type="text" name="location" required>
+            </label>
+            <label class="field">
+              <span>Size (sqm)</span>
+              <input type="number" name="size" required>
+            </label>
+            <label class="field">
+              <span>Rooms</span>
+              <input type="number" name="rooms" required>
+            </label>
+            <label class="field">
+              <span>Move-in date</span>
+              <input type="date" name="movein" required>
+            </label>
+            <label class="field">
+              <span>Image</span>
+              <input type="file" name="image" accept=".jpg,.jpeg,.png,.webp" required>
+            </label>
+            <div class="action-row">
+              <button class="btn btn-primary" type="submit">Publish property</button>
+            </div>
+          </form>
+        </div>
+
+        <div class="page-section">
+          <p class="eyebrow">Async notifications</p>
+          <h2>Reservation interest feed</h2>
+          <div id="seller-notifications" class="dashboard-grid"></div>
+        </div>
+      </section>
+
+      <section class="page-section" style="margin-top:1rem;">
+        <div class="section-head">
+          <div>
+            <p class="eyebrow">My properties</p>
+            <h2>Manage your current listings</h2>
+          </div>
+        </div>
+        <div id="my-properties" class="listing-grid"></div>
+      </section>
+    </main>
+
+    <footer></footer>
+  </div>
+
+  <script type="module" src="js/list-property.js"></script>
+</body>
+</html>

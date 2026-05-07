@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Delala Geza | Home</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="site-shell">
+    <header class="site-header">
+      <a class="brand" href="index.html">
+        <div class="brand-mark">DG</div>
+        <div class="brand-copy">
+          <strong>Delala Geza</strong>
+          <small>Low-bandwidth rental discovery for Ethiopia</small>
+        </div>
+      </a>
+      <nav class="site-nav">
+        <a class="active" href="index.html">Home</a>
+        <a href="browse.html">Browse</a>
+        <a href="list-property.html">Seller Hub</a>
+        <a href="about.html">Architecture</a>
+      </nav>
+      <div id="nav-user" class="user-slot"></div>
+    </header>
+
+    <main>
+      <section class="hero">
+        <div class="hero-copy page-section">
+          <p class="eyebrow">Architecturally significant prototype</p>
+          <h1>Guest, buyer, and seller journeys backed by modular PHP services.</h1>
+          <p class="lead">This working prototype demonstrates API communication, MySQL-backed data retrieval, idempotent reservation flow, role-based access, event logging, and frontend interaction tuned for unstable 3G and 4G conditions.</p>
+          <div class="button-row">
+            <a class="btn btn-primary" href="browse.html">Browse homes</a>
+            <a class="btn btn-secondary" href="login.html">Login by role</a>
+          </div>
+          <div class="stats-grid" style="margin-top:1.3rem;">
+            <article class="metric-card">
+              <p class="eyebrow">Properties</p>
+              <h3 id="property-count">0</h3>
+            </article>
+            <article class="metric-card">
+              <p class="eyebrow">Bookings</p>
+              <h3 id="booking-count">0</h3>
+            </article>
+            <article class="metric-card">
+              <p class="eyebrow">Notifications</p>
+              <h3 id="notify-count">0</h3>
+            </article>
+          </div>
+        </div>
+
+        <aside class="hero-panel">
+          <p class="eyebrow">ASR highlights</p>
+          <h3>What this prototype applies</h3>
+          <ul class="panel-list">
+            <li>CQRS-inspired read/write split between search and commands</li>
+            <li>Idempotent booking requests for slow connections</li>
+            <li>Strategy-based Telebirr and Chapa payment simulation</li>
+            <li>Repository and service layers for clean backend modules</li>
+            <li>Rate limiting and event logging as gateway and async prototypes</li>
+          </ul>
+        </aside>
+      </section>
+
+      <section class="page-section">
+        <div class="section-head">
+          <div>
+            <p class="eyebrow">Featured listings</p>
+            <h2>Search and details pages are connected to live PHP APIs.</h2>
+          </div>
+          <a class="btn btn-secondary" href="browse.html">Open full catalog</a>
+        </div>
+        <div id="featured-listings" class="listing-grid"></div>
+      </section>
+
+      <section class="page-section">
+        <div class="section-head">
+          <div>
+            <p class="eyebrow">Prototype modules</p>
+            <h2>Each responsibility is separated into its own service.</h2>
+          </div>
+        </div>
+        <div class="feature-grid">
+          <article class="panel">
+            <h3>Auth service</h3>
+            <p class="support-text">Buyer, seller, and guest sessions use a shared auth endpoint and session manager.</p>
+          </article>
+          <article class="panel">
+            <h3>Property service</h3>
+            <p class="support-text">Browse, create, update, and delete operations flow through repositories and audit logging.</p>
+          </article>
+          <article class="panel">
+            <h3>Booking service</h3>
+            <p class="support-text">Reservations use idempotency keys and payment strategies to protect against duplicate charges.</p>
+          </article>
+          <article class="panel">
+            <h3>Notification service</h3>
+            <p class="support-text">Reservation events are logged and surfaced as seller notifications to mimic an async pipeline.</p>
+          </article>
+        </div>
+      </section>
+    </main>
+
+    <footer></footer>
+  </div>
+
+  <script type="module" src="js/index.js"></script>
+</body>
+</html>

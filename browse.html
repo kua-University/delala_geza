@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Browse Properties | Delala Geza</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="site-shell">
+    <header class="site-header">
+      <a class="brand" href="index.html">
+        <div class="brand-mark">DG</div>
+        <div class="brand-copy">
+          <strong>Delala Geza</strong>
+          <small>Role-aware property marketplace</small>
+        </div>
+      </a>
+      <nav class="site-nav">
+        <a href="index.html">Home</a>
+        <a class="active" href="browse.html">Browse</a>
+        <a href="list-property.html">Seller Hub</a>
+        <a href="about.html">Architecture</a>
+      </nav>
+      <div id="user-profile-container" class="user-slot"></div>
+    </header>
+
+    <main>
+      <section class="page-section">
+        <div class="section-head">
+          <div>
+            <p class="eyebrow">Search API</p>
+            <h2>Browse listings through the PHP query module.</h2>
+          </div>
+          <p class="support-text">The filters below demonstrate read-side querying and fuzzy-friendly location search.</p>
+        </div>
+
+        <form id="filterForm" class="search-grid">
+          <label class="field">
+            <span>Keyword</span>
+            <input type="search" name="keyword" placeholder="Apartment, Addis, Mekelle">
+          </label>
+          <label class="field">
+            <span>Location</span>
+            <select name="location">
+              <option>All locations</option>
+              <option>Addis Ababa</option>
+              <option>Mekelle</option>
+              <option>Bahir Dar</option>
+              <option>Hawassa</option>
+              <option>Dire Dawa</option>
+            </select>
+          </label>
+          <label class="field">
+            <span>Min price</span>
+            <input type="number" name="min_price" placeholder="0">
+          </label>
+          <label class="field">
+            <span>Max price</span>
+            <input type="number" name="max_price" placeholder="Any">
+          </label>
+          <label class="field">
+            <span>Transaction</span>
+            <select name="transaction_type">
+              <option>All</option>
+              <option>Rent</option>
+              <option>Sale</option>
+            </select>
+          </label>
+          <label class="field">
+            <span>Property type</span>
+            <select name="property_type">
+              <option>All</option>
+              <option>Apartment</option>
+              <option>Villa</option>
+              <option>Studio</option>
+              <option>Penthouse</option>
+              <option>Single-family home</option>
+            </select>
+          </label>
+          <div class="action-row" style="align-items:end;">
+            <button class="btn btn-primary" type="submit">Apply filters</button>
+            <button class="btn btn-secondary" id="clearFilters" type="button">Clear</button>
+          </div>
+        </form>
+      </section>
+
+      <section class="page-section">
+        <div class="section-head">
+          <div>
+            <p class="eyebrow">Results</p>
+            <h2 id="property-count">0 properties found</h2>
+          </div>
+        </div>
+        <div id="property-grid" class="listing-grid"></div>
+      </section>
+    </main>
+
+    <footer></footer>
+  </div>
+
+  <script type="module" src="js/browse.js"></script>
+</body>
+</html>

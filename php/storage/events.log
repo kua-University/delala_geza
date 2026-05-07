@@ -1,0 +1,2 @@
+{"event":"reservation.created","payload":{"owner_id":7,"property_id":17,"title":"New reservation interest","message":"Guest Explorer started a reservation for Apartment in Gondar."},"created_at":"2026-05-07T04:32:36+00:00"}
+{"event":"reservation.created","payload":{"owner_id":2,"property_id":1,"title":"New reservation interest","message":"Nebiyu Haile started a reservation for Apartment in mekelle."},"created_at":"2026-05-07T05:00:04+00:00"}

@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Update Property | Delala Geza</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="site-shell">
+    <header class="site-header">
+      <a class="brand" href="index.html">
+        <div class="brand-mark">DG</div>
+        <div class="brand-copy">
+          <strong>Delala Geza</strong>
+          <small>Seller edit flow</small>
+        </div>
+      </a>
+      <nav class="site-nav">
+        <a href="index.html">Home</a>
+        <a href="browse.html">Browse</a>
+        <a class="active" href="list-property.html">Seller Hub</a>
+        <a href="about.html">Architecture</a>
+      </nav>
+      <div id="user-profile-container" class="user-slot"></div>
+    </header>
+
+    <main>
+      <section class="form-shell" style="margin-top:1.5rem;">
+        <p class="eyebrow">Update listing</p>
+        <h2>Edit property details</h2>
+        <form id="updateForm" class="form-grid two" enctype="multipart/form-data">
+          <input type="hidden" name="id" id="propertyId">
+          <label class="field">
+            <span>Property type</span>
+            <select name="property_type" id="property_type">
+              <option value="Single-family home">Single-family home</option>
+              <option value="Apartment">Apartment</option>
+              <option value="Villa">Villa</option>
+              <option value="Studio">Studio</option>
+              <option value="Penthouse">Penthouse</option>
+            </select>
+          </label>
+          <label class="field">
+            <span>Transaction type</span>
+            <select name="transaction_type" id="transaction_type">
+              <option value="Rent">Rent</option>
+              <option value="Sale">Sale</option>
+            </select>
+          </label>
+          <label class="field">
+            <span>Price</span>
+            <input type="number" name="price" id="price" required>
+          </label>
+          <label class="field">
+            <span>Location</span>
+            <input type="text" name="location" id="location" required>
+          </label>
+          <label class="field">
+            <span>Size</span>
+            <input type="number" name="size" id="size" required>
+          </label>
+          <label class="field">
+            <span>Rooms</span>
+            <input type="number" name="rooms" id="rooms" required>
+          </label>
+          <label class="field">
+            <span>Move-in date</span>
+            <input type="date" name="movein" id="movein" required>
+          </label>
+          <label class="field">
+            <span>Replace image</span>
+            <input type="file" name="image" id="image">
+          </label>
+          <div class="field full">
+            <span>Current image</span>
+            <img id="currentImage" src="" alt="Current property image" style="max-width:320px; border-radius:18px;">
+          </div>
+          <div class="action-row">
+            <button class="btn btn-primary" type="submit">Save changes</button>
+            <a class="btn btn-secondary" href="list-property.html">Back to seller hub</a>
+          </div>
+        </form>
+      </section>
+    </main>
+
+    <footer></footer>
+  </div>
+
+  <script type="module" src="js/update-property.js"></script>
+</body>
+</html>

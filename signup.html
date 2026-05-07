@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Sign Up | Delala Geza</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="site-shell">
+    <main class="login-shell">
+      <section class="two-col">
+        <div class="page-section">
+          <p class="eyebrow">Create account</p>
+          <h1>Register as a buyer or seller.</h1>
+          <p class="lead">Signup is intentionally clean and role-specific so the backend can enforce seller and buyer permissions correctly.</p>
+        </div>
+
+        <div class="form-shell">
+          <form id="signupForm" class="form-grid two">
+            <label class="field">
+              <span>First name</span>
+              <input type="text" name="fname" required>
+            </label>
+            <label class="field">
+              <span>Last name</span>
+              <input type="text" name="lname" required>
+            </label>
+            <label class="field full">
+              <span>Email</span>
+              <input type="email" name="email" required>
+            </label>
+            <label class="field full">
+              <span>Phone</span>
+              <input type="text" name="phone" placeholder="0912345678" required>
+            </label>
+            <label class="field full">
+              <span>Role</span>
+              <select name="profile" required>
+                <option value="buyer">Buyer</option>
+                <option value="seller">Seller</option>
+              </select>
+            </label>
+            <label class="field full">
+              <span>Password</span>
+              <input type="password" name="password" required>
+            </label>
+            <label class="field full">
+              <span>Confirm password</span>
+              <input type="password" name="confirm" required>
+            </label>
+            <div class="action-row">
+              <button class="btn btn-primary" type="submit">Create account</button>
+              <a class="btn btn-secondary" href="login.html">Back to login</a>
+            </div>
+          </form>
+        </div>
+      </section>
+    </main>
+
+    <footer></footer>
+  </div>
+
+  <script type="module" src="js/signup.js"></script>
+</body>
+</html>

@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Profile | Delala Geza</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="site-shell">
+    <header class="site-header">
+      <a class="brand" href="index.html">
+        <div class="brand-mark">DG</div>
+        <div class="brand-copy">
+          <strong>Delala Geza</strong>
+          <small>User dashboard</small>
+        </div>
+      </a>
+      <nav class="site-nav">
+        <a href="index.html">Home</a>
+        <a href="browse.html">Browse</a>
+        <a href="list-property.html">Seller Hub</a>
+        <a href="about.html">Architecture</a>
+      </nav>
+      <div id="user-profile-container" class="user-slot"></div>
+    </header>
+
+    <main>
+      <section class="page-section profile-card">
+        <div class="profile-header">
+          <div class="user-slot">
+            <div class="avatar" id="profile-initial">G</div>
+            <div>
+              <h2 id="profile-name">Guest</h2>
+              <p class="support-text">Role-aware prototype profile</p>
+            </div>
+          </div>
+          <button class="btn btn-danger" id="logoutBtn" type="button">Logout</button>
+        </div>
+
+        <div class="metrics-grid">
+          <article class="metric-card">
+            <p class="eyebrow">Email</p>
+            <h3 id="profile-email">guest@example.com</h3>
+          </article>
+          <article class="metric-card">
+            <p class="eyebrow">Role</p>
+            <h3 id="profile-role">guest</h3>
+          </article>
+          <article class="metric-card">
+            <p class="eyebrow">Session mode</p>
+            <h3 id="profile-mode">guest</h3>
+          </article>
+          <article class="metric-card">
+            <p class="eyebrow">Properties in system</p>
+            <h3 id="profile-properties">0</h3>
+          </article>
+          <article class="metric-card">
+            <p class="eyebrow">Recent bookings</p>
+            <h3 id="profile-bookings">0</h3>
+          </article>
+        </div>
+      </section>
+    </main>
+
+    <footer></footer>
+  </div>
+
+  <script type="module" src="js/profile.js"></script>
+</body>
+</html>
